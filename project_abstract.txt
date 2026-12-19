@@ -1,0 +1,9 @@
+PROJECT TITLE: Automated Content Creation and Scheduling Agent
+
+ABSTRACT
+Social-media users and small organizations often spend considerable time preparing captions, selecting hashtags, and organizing post schedules. The Automated Content Creation and Scheduling Agent is an academic prototype designed to simplify this workflow. The application accepts a topic, target platform, writing tone, and optional audience description. It generates a draft caption and relevant hashtags, allows the user to edit the result, and stores the selected date and time in a local SQLite database. A dashboard displays saved posts and supports basic status management.
+
+The prototype is implemented using Python and Streamlit. SQLite is used for persistent local storage. The current content-generation component uses a lightweight template-based baseline and automatic keyword extraction for hashtags. This design keeps the application easy to install and demonstrate. Integration with a large language model and official social-media publishing APIs are proposed as future enhancements.
+
+KEYWORDS
+Automated content creation, social media, Python, Streamlit, SQLite, scheduling, hashtag generation.

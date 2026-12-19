@@ -1,0 +1,29 @@
+1. What is the aim of this project?
+   To simplify social-media content drafting and post scheduling in one application.
+
+2. Which programming language is used?
+   Python.
+
+3. Which framework is used for the user interface?
+   Streamlit.
+
+4. What is SQLite?
+   A lightweight relational database that stores data in a local file.
+
+5. What inputs does the application take?
+   Topic, platform, writing tone and optional target audience.
+
+6. What outputs does it generate?
+   A caption draft and hashtags.
+
+7. Is the current generator a trained deep-learning model?
+   No. The included baseline uses templates and keyword extraction. An LLM can be integrated as future work.
+
+8. Does the app automatically publish posts?
+   No. It saves a schedule locally. Publishing requires official platform APIs and credentials.
+
+9. Why is a database needed?
+   To store post content, platform, schedule date/time and status.
+
+10. What are the future enhancements?
+    LLM integration, user authentication, calendar reminders, official API publishing and analytics.
